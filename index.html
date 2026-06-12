@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>QR Code Generator | Free Online Tool</title>
+
+    <meta
+        name="description"
+        content="Generate custom QR codes online with configurable colors and instant PNG download.">
+
+    <meta
+        name="keywords"
+        content="QR Code Generator, QR Code, QR Tool, PNG QR Code">
+
+    <meta
+        name="author"
+        content="Halim Shabalout">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="left-column">
+
+            <!-- Header: logo + title -->
+            <div class="header">
+                <div class="logo" aria-hidden="true">QR</div>
+                <div class="header-text">
+                    <h1 class="title">QR Code Generator</h1>
+                    <p class="subtitle">Generate beautiful QR codes instantly</p>
+                </div>
+            </div>
+
+            <label class="field-label" for="text">Enter a URL or text</label>
+            <input
+                class="input"
+                type="text"
+                id="text"
+                placeholder="https://github.com/halimshabalout"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="URL or Text">
+
+            <p class="section-label">Customization</p>
+
+            <div class="color-group">
+
+                <div class="color-box">
+                    <label class="color-label" for="foreground">QR Color</label>
+                    <div class="color-picker-row">
+                        <div class="color-swatch-wrapper">
+                            <input type="color" id="foreground" value="#000000">
+                            <div class="color-swatch-preview" id="fgPreview" style="background:#000000;"></div>
+                        </div>
+                        <span class="dropper-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="color-box">
+                    <label class="color-label" for="background">Background Color</label>
+                    <div class="color-picker-row">
+                        <div class="color-swatch-wrapper">
+                            <input type="color" id="background" value="#ffffff">
+                            <div class="color-swatch-preview" id="bgPreview" style="background:#ffffff;"></div>
+                        </div>
+                        <span class="dropper-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+
+            <button id="generateBtn" class="btn btn-primary" type="button">
+                <span class="btn-icon">⚡</span>
+                Generate QR Code
+            </button>
+
+            <button id="downloadBtn" class="btn btn-success" type="button">
+                <span class="btn-icon">⬇</span>
+                Download PNG
+            </button>
+
+        </div>
+
+        <div class="right-column">
+
+            <p class="qr-panel-title">Your QR Code</p>
+
+            <div id="qrcode" class="qrcode-container" aria-live="polite">
+                <!-- Placeholder shown before generation -->
+                <div class="qr-placeholder" id="qrPlaceholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="3" height="3" rx="0.5"/>
+                        <rect x="19" y="14" width="2" height="2" rx="0.5"/>
+                        <rect x="14" y="19" width="2" height="2" rx="0.5"/>
+                        <rect x="18" y="19" width="3" height="2" rx="0.5"/>
+                    </svg>
+                    <span>Your QR code will appear here</span>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            Fast &bull; Simple &bull; Modern
+        </footer>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
